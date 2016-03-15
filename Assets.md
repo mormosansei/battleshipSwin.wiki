@@ -1,5 +1,7 @@
 The following document will list and describe the assets required to develop the battleshipSwin game.
 
+***
+
 Graphical Assets:
 Game Board: A board with a square grid. The one grid asset can be used for both instances of the board.
 Background image(grid): A image of the ocean to sit under the grid.
@@ -10,6 +12,8 @@ Battleship images: (for UI and grid)
            -Submarine
            -Destroyer
            -Patrol Boat
+
+***
 
 Audio Assets:
 Attack sound: A missile sound for when a player launches an attack.
