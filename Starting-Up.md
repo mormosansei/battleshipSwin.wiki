@@ -8,11 +8,17 @@ The game can be played in any of the following modes:
 #### Classic
 The original Battleship game, play the game you know and love.
 #### Timed
+Classic with a twist! You only have 30 seconds to mark all of your shots or they'll fire anywhere!
 #### Battleship Plus
+
 ### Single-player
 ### Multi-player
-#### Local
-#### Online
+* #### Local
+* test
+* #### Online
+* test2
+
+![test](https://placeholdit.imgix.net/~text?txtsize=33&txt=350%C3%97150&w=350&h=150)
 
 ## Options
 ### Video
