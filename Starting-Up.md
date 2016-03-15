@@ -18,7 +18,7 @@ Classic with a twist! You only have 30 seconds to mark all of your shots or they
 * #### Online
 * test2
 
-![test](https://placeholdit.imgix.net/~text?txtsize=33&txt=350%C3%97150&w=350&h=150)
+![test](http://canleyheightsrsl.com.au/wp-content/uploads/2013/12/placeholder.jpg)
 
 ## Options
 ### Video
