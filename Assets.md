@@ -34,4 +34,6 @@ Plop sound: When a players attack fails to hit anything and  sinks into the ocea
 
 Explosion: When a player succeeds in hitting an enemy ship.
 
+Explosion 2: When a player succeeds in sinking an enemy ship.
+
 Background music: A war song to make battle more fun.
