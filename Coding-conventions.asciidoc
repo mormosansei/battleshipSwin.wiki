@@ -1,0 +1,33 @@
+Coding conventions.
+
+Note: Some of the following will be very basic principals so I will only briefly explain them. If further clarification is needed contact me on slack and I will update this page.
+Also this is first draft, let me know if i missed anything.
+
+
+1. Indentation.
+All programmers must indent their code so that it can be read easily by the other programmers in the group.
+
+2. Comments.
+Comments should be included in all code written by the programmers working on this project. At a minimum comments will be included in.
+  - Methods - Comments should tell us what the method does and how it relates to other parts of the program.
+           - Comments should explain what arguments are used and their purpose.
+           - Comments should explain the function and what is being returned (if anything).
+  - Variables
+           - Comments should explain the purpose of the variables created. Note: this need not include simple local variable such as counters.
+  - Resources - (eg. loaded images)Comments should explain what and why the resource is included.
+  - Custom data types - Comments should explain the structure and purpose of custom data types.
+  - Processes - Comments need not explain every line but any block of code that is not clearly obvious please comment. Use common scene here people.
+
+3. Testing.
+All code deliverables should be tested and tests should be documented before submission. Programmers should adhere to any vitrification procedures required.
+
+4.Naming Conventions
+Firstly use descriptive and semantic names eg. for a 'aircraft carrier image' use this full name with the use of the chosen below conventions. Don't name it 'accim' or 'accIm'or 'boat3'. Good examples of are "aircraftCarrierImage" or "image_aircraftCarrier"
+This is where a choice must be made as a group. I will present some options and a decision will be made at next group meeting. Note: Most likely a combination of the optionss will be used, please think about it before the meeting.
+
+Option 1:
+Camel case: With methods objects and global variables starting with a capital and local variables staring lowercase.
+Option 2: 
+Snake case: With methods objects starting with a capital, global variables starting with a '_' and local variables staring lowercase.
+Option 3:
+First letter labels: 'g' for global variables, 'l' for local variables, 'a' for arguments. To be used in tandem with either option 1 or 2.
