@@ -27,7 +27,9 @@ This is where a choice must be made as a group. I will present some options and 
 
 Option 1:
 -Camel case: With methods objects and global variables starting with a capital and local variables staring lowercase.
+
 Option 2: 
 -Snake case: With methods objects starting with a capital, global variables starting with a '_' and local variables staring lowercase.
+
 Option 3:
 -First letter labels: 'g' for global variables, 'l' for local variables, 'a' for arguments. To be used in tandem with either option 1 or 2.
