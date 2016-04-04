@@ -1,7 +1,5 @@
 # Functional Issues
 
-## Gameplay Issues
-
 There are two major functional issues that have been uncovered as a result of playing the game. These are:
 
 **1. On the battleship placement screen, all ships are placed 4 squares below mouse cursor.**
