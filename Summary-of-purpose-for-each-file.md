@@ -1,6 +1,6 @@
-#####Discovery Controller.vb##### 
+#Discovery Controller.vb#
 - The battle phase is handled by the DiscoveryController.
-#####DeploymentController.vb#####
+#DeploymentController.vb#
 - The DeploymentController controls the players actions during the deployment phase.
 EndingGameController.vb
 -The EndingGameController is responsible for managing the interactions at the end of a game.
