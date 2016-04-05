@@ -24,7 +24,8 @@ HighScoreController.vb
 
 MenuController.vb
 - The menu controller handles the drawing and user interactions from the menus in the game. These include the main menu, game menu and the settings menu.
-Utility Functions.vb 
+
+UtilityFunctions.vb 
 - This includes a number of utility methods for drawing and interacting with the Mouse.
 
 ###Model Folder
