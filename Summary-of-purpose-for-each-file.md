@@ -16,7 +16,7 @@ GameResources.vb
 - No comment on purpose, provides resources for the game (fonts, images, sounds, resources)
 
 GameState.vb
--The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
+- The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
 
 HighScoreController.vb
 - Controls displaying and collecting high score data.
@@ -27,7 +27,7 @@ MenuController.vb
 Utility Functions.vb 
 - This includes a number of utility methods for drawing and interacting with the Mouse.
 
-Model Folder
+###Model Folder
 
 AIHardPlayer.vb
 - AIHardPlayer is a type of player. This AI will know directions of ships when it has found 2 ship tiles and will try to destroy that ship. If that ship is not destroyed, it will shoot the other way. Ship still not destroyed, then the AI knows it has hit multiple ships. Then will try to destroy all around tiles that have been hit.
