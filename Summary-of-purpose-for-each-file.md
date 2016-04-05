@@ -1,4 +1,4 @@
-#Discovery Controller.vb 
+###Discovery Controller.vb 
 - The battle phase is handled by the DiscoveryController.
 DeploymentController.vb
 - The DeploymentController controls the players actions during the deployment phase.
