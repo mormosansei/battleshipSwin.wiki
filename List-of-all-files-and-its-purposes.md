@@ -10,10 +10,10 @@ GameController.vb
 - The GameController is responsible for controlling the game, managing user input, and displaying the current state of the game.
 
 GameLogic.vb
-- No comment on purpose, Seems like it is used to start and end the game , provides game logic(open new graphics windows, play/stop music, handle user input)
+- No documentation on purpose, It is used to start and end the game , provides game logic(open new graphics windows, play/stop music, handle user input)
 
 GameResources.vb
-- No comment on purpose, provides resources for the game (fonts, images, sounds, resources)
+- No documentation on purpose, provides resources for the game (fonts, images, sounds, resources)
 
 GameState.vb
 - The GameStates represent the state of the Battleships game play. This is used to control the actions and view displayed to the player.
