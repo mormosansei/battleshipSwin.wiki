@@ -12,7 +12,7 @@ A web based code conversion app with no batch upload facility.
 ### SharpDevelop
 SharpDevelop is an IDE which features a built in code converter, though it is known to be buggy.
 
-**After investigating these options in depth, I recommend using Telerik Code Converter, largely because its batch upload and convert facility is advantageous over its competitors.**
+**After investigating these options in depth, I recommend using Telerik Code Converter, largely because its batch upload and convert facility is advantageous over its competitors. It has also been successfully utilized for similar code conversion tasks in the past, and comes recommended by people who have successfully completed this unit.**
 
 
 
